@@ -13,3 +13,6 @@ Frontend/.env.*.local
 .vs/
 .vscode/
 *.user
+
+# Claude Code local state
+.claude/
